@@ -1,0 +1,18 @@
+package com.example.splitchat.enums;
+
+public enum SplitState {
+	START,
+	AWAITING_UPI,
+	MAIN_MENU,
+	AWAITING_NOTE,
+	AWAITING_NOTE_SEND,
+	AWAITING_NOTE_CONFIRM,
+	AWAITING_NAME,
+	AWAITING_AMOUNT,        
+    AWAITING_AMOUNT_CONFIRM,
+    AWAITING_CONTACTS,      
+    AWAITING_CONTACTS_CONFIRM,
+    SPLIT_READY,
+    COMPLETED,              
+    CANCELLED       
+}
